@@ -3,7 +3,7 @@ from  tkinter import Button, Label, Tk ,Entry
 import os
 #----colors------
 bg ="#333d56"
-pink="#f5f5e7"
+text="#f5f5e7"
 
 window = Tk()
 window.title("YouTube Downloader")
